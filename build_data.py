@@ -68,6 +68,29 @@ for key,col in [('church','教會類型'),('years','信主多久')]:
     for label,rs in sorted(g.items(),key=lambda kv:-len(kv[1])):
         if len(rs)>=K and label!='未填寫': D['groups'][key][label]=stats(rs)
     print(key,[(k,len(v)) for k,v in g.items()])
+# V0.2: whole-sample two-axis aggregates and oriented Pearson correlations.
+from itertools import combinations
+numeric=[k for k in AX if k!='gov']
+def position(k,v):
+    a=AX[k]; x=(v-a['min'])/(a['max']-a['min'])
+    return 100*(1-x if a['highSide']=='left' else x)
+def pair_stats(x,y):
+    vals=[(position(x,r[AXCOL[x][1]]),position(y,r[AXCOL[y][1]])) for r in rows if all(isinstance(r[AXCOL[k][1]],(int,float)) and AX[k]['min']<=r[AXCOL[k][1]]<=AX[k]['max'] for k in (x,y))]
+    n=len(vals); counts=[0]*25
+    for a,b in vals: counts[min(4,int(b/20))*5+min(4,int(a/20))]+=1
+    cells=[round(100*c/n,1) if c>=K else None for c in counts]
+    mx=sum(a for a,b in vals)/n;my=sum(b for a,b in vals)/n
+    cross=sum((a-mx)*(b-my) for a,b in vals); denom=math.sqrt(sum((a-mx)**2 for a,b in vals)*sum((b-my)**2 for a,b in vals))
+    return {'n':n,'cells':cells,'r':round(cross/denom,3) if denom else None}
+D['version']=2
+D['pairs']={x+'_'+y:pair_stats(x,y) for x,y in combinations(numeric,2)}
+D['quartiles']={}
+for k in numeric:
+    vs=sorted(r[AXCOL[k][1]] for r in rows if isinstance(r[AXCOL[k][1]],(int,float)) and AX[k]['min']<=r[AXCOL[k][1]]<=AX[k]['max'])
+    def quantile(p):
+        i=(len(vs)-1)*p;lo=int(i);hi=min(lo+1,len(vs)-1);return round(vs[lo]+(i-lo)*(vs[hi]-vs[lo]),2)
+    D['quartiles'][k]={'n':len(vs),'p25':quantile(.25),'p50':quantile(.5),'p75':quantile(.75)}
+
 print('N',len(rows),'date',D['start'],D['end'],'mismatches',mismatch)
 (P/'stats.json').write_text(json.dumps(D,ensure_ascii=False,separators=(',',':')))
 # standalone preview and deployable index (all aggregate data inline)
