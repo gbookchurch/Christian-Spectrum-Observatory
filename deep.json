@@ -1,0 +1,578 @@
+{
+  "traditions-card-5": {
+    "nodes": [
+      [
+        "改革宗",
+        "神學與教會傳統"
+      ],
+      [
+        "長老會",
+        "常見的教會制度與宗派"
+      ],
+      [
+        "福音派",
+        "可以跨越宗派的運動"
+      ]
+    ],
+    "kind": "layers",
+    "caption": "同一位信徒可能同時使用三種身分，彼此不是單一路徑。",
+    "ask": "所以改革宗一定等於長老會嗎？",
+    "answer": "不一定。改革宗涵蓋更廣的思想與教會傳統；長老會則通常承接改革宗，也有特定治理方式。",
+    "person": "約翰・加爾文 John Calvin",
+    "work": "《基督教要義》 Institutes of the Christian Religion",
+    "why": "改革宗神學的重要早期系統著作；不能涵蓋後世全部改革宗發展。",
+    "ref": [
+      "St Andrews：自由意志（含加爾文）",
+      "https://www.saet.ac.uk/Christianity/FreeWill"
+    ]
+  },
+  "traditions-card-13": {
+    "nodes": [
+      [
+        "教會家族",
+        "長老會、浸信會等"
+      ],
+      [
+        "福音派",
+        "歸信、聖經、十字架、行動"
+      ],
+      [
+        "個別信徒",
+        "可能同時有其他取向"
+      ]
+    ],
+    "kind": "layers",
+    "caption": "三個層次可交疊，沒有統一的全球福音派治理制度。",
+    "ask": "我的教會是浸信會，還可以是福音派嗎？",
+    "answer": "可以。浸信會是教會傳統，福音派是跨宗派身分；兩者回答的是不同問題。",
+    "ref": [
+      "普世教會協會：教會家族",
+      "https://oikoumene.org/church-families"
+    ]
+  },
+  "traditions-card-15": {
+    "nodes": [
+      [
+        "五旬節派",
+        "形成許多教會傳統"
+      ],
+      [
+        "靈恩更新",
+        "可在既有宗派內發生"
+      ],
+      [
+        "共同關注",
+        "聖靈與當代恩賜"
+      ]
+    ],
+    "kind": "compare",
+    "caption": "兩者有歷史交集，但組織身分、聖靈洗與恩賜教導各有差異。",
+    "ask": "會說方言就表示我改宗派了嗎？",
+    "answer": "不一定，靈恩更新可以出現在原有宗派中；教會歸屬與恩賜觀是不同的事。",
+    "ref": [
+      "普世教會協會：教會家族",
+      "https://oikoumene.org/church-families"
+    ]
+  },
+  "modern-theology-card-0": {
+    "nodes": [
+      [
+        "上帝主動啟示",
+        "耶穌基督居中心"
+      ],
+      [
+        "聖經見證",
+        "指向神的話"
+      ],
+      [
+        "教會神學",
+        "反省宣講與信仰"
+      ]
+    ],
+    "kind": "flow",
+    "caption": "巴特神學的一個簡化閱讀角度；三者關係不是機械的因果。",
+    "ask": "巴特是叫大家不要讀聖經嗎？",
+    "answer": "不是。他強調聖經見證基督，也要求教會的宣講接受這個見證的檢驗。",
+    "person": "卡爾・巴特 Karl Barth",
+    "work": "《教會教義學》 Church Dogmatics",
+    "why": "以神在耶穌基督中的自我啟示為中心的大型神學著作。",
+    "ref": [
+      "Oxford Academic：Karl Barth’s Church Dogmatics",
+      "https://academic.oup.com/edited-volume/34439/chapter-abstract/292240572"
+    ]
+  },
+  "modern-theology-card-2": {
+    "nodes": [
+      [
+        "世界中的事件",
+        "變化與生成"
+      ],
+      [
+        "神與世界的關係",
+        "相互關聯的哲學理解"
+      ],
+      [
+        "神的能力",
+        "不同於單向控制的模型"
+      ]
+    ],
+    "kind": "layers",
+    "caption": "過程神學有不同版本，不能直接視同開放神論。",
+    "ask": "過程神學只是說神不知道未來嗎？",
+    "answer": "它還涉及世界如何存在、事件如何生成以及神與世界的關係，不只談預知。",
+    "person": "阿爾弗雷德・諾思・懷德海 A. N. Whitehead",
+    "work": "Process and Reality（《過程與實在》）",
+    "why": "過程哲學的重要著作，為後來的過程神學提供哲學資源。",
+    "ref": [
+      "Stanford 哲學百科：Process Theism",
+      "https://plato.stanford.edu/entries/process-theism/"
+    ]
+  },
+  "modern-theology-card-3": {
+    "nodes": [
+      [
+        "已發生的事",
+        "確定"
+      ],
+      [
+        "未來的自由選擇",
+        "仍有開放可能"
+      ],
+      [
+        "神的知識",
+        "認識一切可知之事（部分版本）"
+      ]
+    ],
+    "kind": "layers",
+    "caption": "開放神論內部對未來真值與神知識的表述不同，圖示只呈現典型主張。",
+    "ask": "這樣是不是說神什麼都不知道？",
+    "answer": "不是。支持者通常認為神完全知道已定的事和未定的可能性，爭論在於未來自由行動是否已有確定真值。",
+    "ref": [
+      "St Andrews：Providence",
+      "https://www.saet.ac.uk/Christianity/Providence"
+    ]
+  },
+  "grace-card-0": {
+    "nodes": [
+      [
+        "神的揀選",
+        "救恩主動性"
+      ],
+      [
+        "恩典的工作",
+        "使人回應"
+      ],
+      [
+        "信心與生命",
+        "救恩的果效"
+      ]
+    ],
+    "kind": "flow",
+    "caption": "典型改革宗救恩的概念順序，不是對每位信徒經歷的時間表。",
+    "ask": "加爾文主義是不是說信心毫無意義？",
+    "answer": "信心仍很重要。典型改革宗理解它是神施恩的結果，也是人領受基督的方式。",
+    "ref": [
+      "St Andrews：Free Will",
+      "https://www.saet.ac.uk/Christianity/FreeWill"
+    ]
+  },
+  "grace-card-1": {
+    "nodes": [
+      [
+        "神先施恩",
+        "不是靠自己發起救恩"
+      ],
+      [
+        "人可以回應",
+        "也可能拒絕"
+      ],
+      [
+        "信靠基督",
+        "恩典中的信心"
+      ]
+    ],
+    "kind": "flow",
+    "caption": "典型亞米念取向；不同傳統對堅忍與失落救恩的理解有差異。",
+    "ask": "亞米念主義是不是靠自己得救？",
+    "answer": "不是這個意思。它同樣強調恩典優先，差異之一在於恩典能否被人拒絕。",
+    "ref": [
+      "St Andrews：Free Will",
+      "https://www.saet.ac.uk/Christianity/FreeWill"
+    ]
+  },
+  "grace-card-2": {
+    "nodes": [
+      [
+        "可能處境",
+        "如果小安遇到某件事"
+      ],
+      [
+        "中間知識",
+        "他在此處境會自由如何選"
+      ],
+      [
+        "神的創造與護理",
+        "神選擇實現何種世界"
+      ]
+    ],
+    "kind": "layers",
+    "caption": "這是邏輯關係，不是神在時間中先不知道、後來才知道。",
+    "ask": "神知道我的選擇，等於神逼我選嗎？",
+    "answer": "莫林主義試圖區分預知與造成行動。神知道人在可能處境的選擇，但仍主張人的選擇具有自由。",
+    "person": "路易斯・德・莫利納 Luis de Molina",
+    "work": "Concordia（1588）",
+    "why": "以中間知識討論神的護理、恩典與人的自由。",
+    "ref": [
+      "St Andrews：Free Will",
+      "https://www.saet.ac.uk/Christianity/FreeWill"
+    ]
+  },
+  "salvation-card-0": {
+    "nodes": [
+      [
+        "救恩的根源",
+        "基督"
+      ],
+      [
+        "今生明確信靠",
+        "較嚴格排他論的條件"
+      ],
+      [
+        "未聞福音者",
+        "涉及例外與不同版本"
+      ]
+    ],
+    "kind": "flow",
+    "caption": "此圖說明較嚴格排他論，不代表所有排他論者對嬰兒或其他特殊情境有同樣答案。",
+    "ask": "排他論就一定能判定某個人最後怎樣嗎？",
+    "answer": "不同版本對特殊情境有不同回答，神學立場與對個別人的判斷仍需區分。",
+    "ref": [
+      "St Andrews：Christian Theology of Religions",
+      "https://www.saet.ac.uk/Christianity/ChristianTheologyofReligions"
+    ]
+  },
+  "salvation-card-1": {
+    "nodes": [
+      [
+        "基督",
+        "救恩根源"
+      ],
+      [
+        "明確認識基督者",
+        "在福音中回應"
+      ],
+      [
+        "未明確認識者",
+        "可能在恩典中回應"
+      ]
+    ],
+    "kind": "branch",
+    "caption": "可能得救不等於必然人人得救，也不等於認為所有宗教本身都同樣能救人。",
+    "ask": "包容論跟普救論是一樣的嗎？",
+    "answer": "不一樣。包容論談未聞福音者是否可能藉基督得救，普救論談最後是否人人得救。",
+    "person": "卡爾・拉內 Karl Rahner",
+    "why": "其包容論版本試圖調和基督救恩的唯一性與神普遍的救恩意願。",
+    "ref": [
+      "St Andrews：Christian Theology of Religions",
+      "https://www.saet.ac.uk/Christianity/ChristianTheologyofReligions"
+    ]
+  },
+  "cross-card-0": {
+    "nodes": [
+      [
+        "罪與責任",
+        "人面對罪的後果"
+      ],
+      [
+        "基督的代替",
+        "承擔罪應受的刑罰"
+      ],
+      [
+        "赦免與和好",
+        "救贖的果效"
+      ]
+    ],
+    "kind": "flow",
+    "caption": "刑罰代替是贖罪理解之一，不是所有代替觀的總稱。",
+    "ask": "所有贖罪理論都是在談刑罰嗎？",
+    "answer": "不是。不同理論會把焦點放在罪責、邪惡權勢、關係修復或人心轉化。",
+    "ref": [
+      "Stanford 哲學百科：Atonement",
+      "https://plato.stanford.edu/entries/atonement/"
+    ]
+  },
+  "cross-card-1": {
+    "nodes": [
+      [
+        "罪與死亡的權勢",
+        "捆綁"
+      ],
+      [
+        "基督的死與復活",
+        "勝過權勢"
+      ],
+      [
+        "新的生命",
+        "釋放與和好"
+      ]
+    ],
+    "kind": "flow",
+    "caption": "以釋放與勝利為主軸，不排除同時採用其他贖罪圖像。",
+    "ask": "十字架明明像失敗，怎麼叫得勝？",
+    "answer": "這個觀點把十字架與復活放在一起，從基督勝過罪與死亡的角度理解救贖。",
+    "person": "古斯塔夫・奧連 Gustaf Aulén",
+    "work": "Christus Victor（英譯 1931）",
+    "why": "近代使基督得勝的贖罪圖像受到廣泛討論的著作。",
+    "ref": [
+      "St Andrews：Reconciliation",
+      "https://www.saet.ac.uk/Christianity/Reconciliation"
+    ]
+  },
+  "cross-card-2": {
+    "nodes": [
+      [
+        "基督的自我奉獻",
+        "顯明神的愛"
+      ],
+      [
+        "人被愛觸動",
+        "悔改與信靠"
+      ],
+      [
+        "新的生活",
+        "以愛回應"
+      ]
+    ],
+    "kind": "flow",
+    "caption": "道德感化不是只靠模仿好榜樣，也有更複雜的歷史詮釋。",
+    "ask": "道德感化是不是把耶穌當成勵志老師？",
+    "answer": "這會過度簡化。相關理論強調基督的愛如何帶來人心和關係的轉化。",
+    "person": "彼得・阿伯拉爾 Peter Abelard",
+    "why": "常被連結到道德感化取向，但現代研究提醒其贖罪思想更為複雜。",
+    "ref": [
+      "St Andrews：Jesus as the Pattern of Love in Atonement",
+      "https://www.saet.ac.uk/Christianity/JesusasthePatternofLoveinAtonement"
+    ]
+  },
+  "cross-card-3": {
+    "nodes": [
+      [
+        "罪造成失序",
+        "人無法自行補足"
+      ],
+      [
+        "基督的自我奉獻",
+        "滿足應有的責任"
+      ],
+      [
+        "和好",
+        "關係與秩序修復"
+      ]
+    ],
+    "kind": "flow",
+    "caption": "安瑟倫的滿足論與後來刑罰代替觀有歷史關聯，不能直接等同。",
+    "ask": "滿足論就是刑罰代替嗎？",
+    "answer": "兩者都處理罪造成的問題，但滿足論主要談補足應有的責任或榮耀，刑罰代替則特別強調刑罰。",
+    "person": "坎特伯里安瑟倫 Anselm of Canterbury",
+    "work": "Cur Deus Homo（《神為何成為人》）",
+    "why": "中世紀滿足論的重要著作。",
+    "ref": [
+      "Stanford 哲學百科：Atonement",
+      "https://plato.stanford.edu/entries/atonement/"
+    ]
+  },
+  "scripture-card-1": {
+    "nodes": [
+      [
+        "權威與可靠性",
+        "聖經無誤的主張"
+      ],
+      [
+        "文體與原意",
+        "如何判斷作者所肯定的事"
+      ],
+      [
+        "詮釋與應用",
+        "今日如何理解"
+      ]
+    ],
+    "kind": "layers",
+    "caption": "肯定無誤與採取某一種詮釋方法不是完全相同的判斷。",
+    "ask": "相信無誤就要把每句詩歌當科學描述嗎？",
+    "answer": "不少無誤論者也承認比喻、詩歌與其他文體，需要先理解作者想表達的意思。",
+    "work": "《芝加哥聖經無誤宣言》（1978）",
+    "why": "一份具影響力的福音派無誤論文件，屬特定傳統的自述。",
+    "ref": [
+      "Moody Bible Institute：Chicago Statement",
+      "https://www.moodybible.org/beliefs/chicago-statement-biblical-inerrancy/"
+    ]
+  },
+  "scripture-card-3": {
+    "nodes": [
+      [
+        "經文形成",
+        "作者、處境與傳承"
+      ],
+      [
+        "歷史研究",
+        "語言、文本與社會背景"
+      ],
+      [
+        "神學閱讀",
+        "如何與信仰詮釋連結"
+      ]
+    ],
+    "kind": "flow",
+    "caption": "歷史批判法是研究方法，使用它本身不能決定一個人的聖經權威觀。",
+    "ask": "研究聖經歷史就是不相信聖經嗎？",
+    "answer": "不必然。研究方法和信仰立場需要分開；不同神學家會用不同方式把研究結果納入神學。",
+    "ref": [
+      "梵二《天主的啟示》11–12 節",
+      "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html"
+    ]
+  },
+  "endtimes-card-0": {
+    "nodes": [
+      [
+        "現今時期",
+        "教會與歷史"
+      ],
+      [
+        "基督再來",
+        "千禧年開始之前"
+      ],
+      [
+        "千禧年",
+        "基督掌權的時期"
+      ]
+    ],
+    "kind": "timeline",
+    "caption": "只標出再來與千禧年的順序；各前千禧年版本對其他事件另有解釋。",
+    "ask": "前千禧年就是一定相信七年大災難嗎？",
+    "answer": "不一定。歷史前千禧年與時代論式前千禧年等版本，在被提及大災難等問題上有差異。",
+    "ref": [
+      "St Andrews：Millenarianism",
+      "https://www.saet.ac.uk/Christianity/Millenarianism"
+    ]
+  },
+  "endtimes-card-1": {
+    "nodes": [
+      [
+        "現今時期",
+        "福音在世界傳播"
+      ],
+      [
+        "千禧年",
+        "福音興盛的時期"
+      ],
+      [
+        "基督再來",
+        "千禧年之後"
+      ]
+    ],
+    "kind": "timeline",
+    "caption": "只呈現典型後千禧年觀的相對順序，並不預測實際年份。",
+    "ask": "後千禧年是說人類自己就能建立天國嗎？",
+    "answer": "其典型觀點期待神藉福音在歷史中工作；不同支持者對這段時期的描述並不一致。",
+    "ref": [
+      "St Andrews：Millenarianism",
+      "https://www.saet.ac.uk/Christianity/Millenarianism"
+    ]
+  },
+  "endtimes-card-2": {
+    "nodes": [
+      [
+        "基督第一次來臨",
+        "開始新的時代"
+      ],
+      [
+        "現今時期",
+        "千禧年採非字面理解"
+      ],
+      [
+        "基督再來",
+        "末後完成"
+      ]
+    ],
+    "kind": "timeline",
+    "caption": "無千禧年論通常把千禧年理解為現今的基督掌權時期，並非否認啟示錄中的千禧年經文。",
+    "ask": "無千禧年論是不是說沒有神的國？",
+    "answer": "不是。它通常把千禧年的意義理解為基督現今的掌權，期待祂再來時的完成。",
+    "ref": [
+      "St Andrews：Millenarianism",
+      "https://www.saet.ac.uk/Christianity/Millenarianism"
+    ]
+  },
+  "judgment-card-0": {
+    "nodes": [
+      [
+        "末後審判",
+        "神對人的審判"
+      ],
+      [
+        "未得救者",
+        "最終的失落"
+      ],
+      [
+        "永遠的結局",
+        "持續刑罰或隔絕"
+      ]
+    ],
+    "kind": "flow",
+    "caption": "永刑觀內部對刑罰與隔絕的性質有差異，圖示不判定個別人的命運。",
+    "ask": "相信永刑，就一定認為地獄是字面上的火嗎？",
+    "answer": "不一定。不同傳統對火、痛苦、隔絕的語言有不同理解。",
+    "ref": [
+      "Stanford 哲學百科：Heaven and Hell in Christian Thought",
+      "https://plato.stanford.edu/entries/heaven-hell/"
+    ]
+  },
+  "judgment-card-1": {
+    "nodes": [
+      [
+        "永生",
+        "神的賞賜"
+      ],
+      [
+        "末後審判",
+        "罪與死亡的結局"
+      ],
+      [
+        "滅絕論",
+        "未得救者最終不再存在"
+      ]
+    ],
+    "kind": "flow",
+    "caption": "條件不朽和滅絕論密切相關，但前者談不朽的條件，後者談最終結局。",
+    "ask": "這個觀點完全否定神的審判嗎？",
+    "answer": "不是。滅絕論主張審判真實，差異在於未得救者的刑罰及最後結局。",
+    "ref": [
+      "Stanford 哲學百科：Heaven and Hell in Christian Thought",
+      "https://plato.stanford.edu/entries/heaven-hell/"
+    ]
+  },
+  "judgment-card-2": {
+    "nodes": [
+      [
+        "神的救贖",
+        "以基督為中心的普救論"
+      ],
+      [
+        "末後審判",
+        "部分版本理解為矯正"
+      ],
+      [
+        "最終和好",
+        "所有人終將與神和好"
+      ]
+    ],
+    "kind": "flow",
+    "caption": "審判是否具有矯正作用有不同說法；普救論的共同重點在於最終普遍得救。",
+    "ask": "盼望人人得救就算是普救論嗎？",
+    "answer": "還不一定。普世盼望保留不確定性，普救論則主張最終人人得救。",
+    "ref": [
+      "Stanford 哲學百科：Heaven and Hell in Christian Thought",
+      "https://plato.stanford.edu/entries/heaven-hell/"
+    ]
+  }
+}

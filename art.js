@@ -1,0 +1,62 @@
+/* V0.19 Concept illustrations, editorial diagrams and reading notes. */
+const V19ART=__ART_MAP__, V19DEEP=__DEEP_MAP__;
+const V19SHAPES={
+book:'<path d="M9 20 Q26 12 40 23V66Q26 56 9 63ZM40 23Q54 12 71 20V63Q54 56 40 66Z" fill="white"/><path d="M17 30l15 3m-15 7 15 3m16-10 15-3m-15 13 15-3"/>',
+books:'<rect x="10" y="17" width="18" height="50" rx="3"/><rect x="31" y="9" width="18" height="58" rx="3" fill="white"/><path d="M54 19l13-4 12 48-13 4z"/><path d="M14 29h10m11-8h10m-10 36h10"/>',
+church:'<path d="M15 36 40 12 65 36V70H15Z" fill="white"/><path d="M8 37 40 6 72 37M40 0v15m-7-8h14M32 70V48q8-10 16 0v22M20 40h8m24 0h8"/>',
+dome:'<path d="M12 43Q12 18 40 12Q68 18 68 43V70H12Z" fill="white"/><path d="M6 43h68M40 4v15m-7-8h14M31 70V54q9-12 18 0v16"/>',
+cross:'<path d="M32 7H48V28H69V44H48V74H32V44H11V28H32Z" fill="currentColor" stroke="none"/>',
+key:'<circle cx="24" cy="27" r="17" fill="white"/><circle cx="24" cy="27" r="7"/><path d="M37 39 65 67l9-9-9-9-7 7"/>',
+light:'<path d="M40 3 49 28 76 40 49 50 40 77 30 50 4 40 30 28Z" fill="currentColor" stroke="none"/><circle cx="40" cy="40" r="9" fill="white" stroke="none"/>',
+scroll:'<path d="M17 12H60Q70 12 70 22H58V63Q58 72 46 72H15Q4 72 4 61H17Z" fill="white"/><path d="M17 24h31M25 35h24m-24 12h18M4 61h36q-1 11 6 11"/>',
+branch:'<path d="M40 72V38M40 38 17 16M40 38 64 16M40 38V8"/><circle cx="17" cy="16" r="8"/><circle cx="40" cy="8" r="7"/><circle cx="64" cy="16" r="8"/>',
+paths:'<path d="M9 66Q58 65 41 40T67 8M9 66Q17 33 38 32T69 39M9 66Q9 13 27 7" fill="none"/><circle cx="67" cy="8" r="5"/><circle cx="69" cy="39" r="5"/><circle cx="27" cy="7" r="5"/>',
+tree:'<path d="M40 70V36m0 13-17-13m17 5 17-13"/><circle cx="22" cy="29" r="16"/><circle cx="51" cy="25" r="22"/><circle cx="37" cy="13" r="12" fill="white"/>',
+person:'<circle cx="40" cy="19" r="13"/><path d="M17 69V54q0-21 23-21t23 21v15z" fill="white"/>',
+people:'<circle cx="15" cy="24" r="9"/><circle cx="40" cy="15" r="11"/><circle cx="65" cy="24" r="9"/><path d="M3 65V49q12-21 24 0v16ZM24 70V43q16-21 32 0v27ZM53 65V49q12-21 24 0v16Z" fill="white"/>',
+water:'<path d="M40 5Q8 39 13 54a27 27 0 0 0 54 0Q72 39 40 5Z"/><path d="M25 55q7 10 18 10" stroke="white"/>',
+heart:'<path d="M40 70 9 39C-8 9 22 0 40 23 58 0 88 9 71 39Z"/>',
+path:'<path d="M11 70Q72 65 38 39T64 7" stroke-width="12" opacity=".2"/><path d="M11 70Q72 65 38 39T64 7" stroke-dasharray="5 7"/><circle cx="64" cy="7" r="6"/>',
+peace:'<path d="M40 71V10m0 44Q8 52 9 25q29 0 31 29m0-15Q72 37 71 10Q42 10 40 39"/>',
+flame:'<path d="M40 3q8 20-3 28Q53 32 58 15 82 43 67 63 40 85 15 62 2 43 23 25q-4 19 10 20Q25 25 40 3Z"/><path d="M39 42q22 23 1 30Q19 66 39 42Z" fill="white" stroke="none"/>',
+dove:'<path d="M10 24Q33 22 45 45 50 21 68 16l8 6-12 5Q68 65 34 65L8 75l13-22Z" fill="white"/><circle cx="67" cy="22" r="2" fill="currentColor"/>',
+network:'<path d="M40 39 12 12m28 27 27-27M40 39 12 67m28-28 27 28"/><circle cx="40" cy="39" r="12"/><circle cx="12" cy="12" r="8"/><circle cx="67" cy="12" r="8"/><circle cx="12" cy="67" r="8"/><circle cx="67" cy="67" r="8"/>',
+megaphone:'<path d="M7 30H28L66 13V65L28 48H7Z" fill="white"/><path d="M24 48l7 23h12l-9-19M73 25l6-7m-6 34 6 7"/>',
+shield:'<path d="M40 6 70 16V42Q66 63 40 75 14 63 10 42V16Z" fill="white"/><path d="M23 40l12 12 22-28" stroke-width="6"/>',
+candle:'<rect x="25" y="35" width="30" height="37" rx="6" fill="white"/><path d="M40 3q24 26 0 29Q17 29 40 3Z"/><path d="M40 32v12"/>',
+globe:'<circle cx="40" cy="40" r="33" fill="white"/><ellipse cx="40" cy="40" rx="14" ry="33"/><path d="M7 40h66M15 22h50M15 58h50"/>',
+anchor:'<circle cx="40" cy="12" r="9" fill="white"/><path d="M40 21v49M22 30h36M9 44v11q0 17 31 17t31-17V44M3 51l6-7 7 7m48 0 7-7 6 7"/>',
+lens:'<circle cx="32" cy="31" r="23" fill="white"/><path d="M48 48l24 24" stroke-width="10"/><path d="M20 26q4-9 14-9"/>',
+rainbow:'<path d="M7 65V44a33 33 0 0 1 66 0v21" stroke="#f36a35" stroke-width="8"/><path d="M19 65V44a21 21 0 0 1 42 0v21" stroke="#f6ce39" stroke-width="8"/><path d="M31 65V44a9 9 0 0 1 18 0v21" stroke="#36aa77" stroke-width="8"/>',
+question:'<path d="M20 21Q19 5 40 5t20 17Q60 34 40 42v11" stroke-width="8"/><circle cx="40" cy="68" r="5"/>',
+orbit:'<ellipse cx="40" cy="40" rx="36" ry="16" transform="rotate(-33 40 40)"/><ellipse cx="40" cy="40" rx="36" ry="16" transform="rotate(45 40 40)"/><circle cx="40" cy="40" r="10"/>',
+wave:'<path d="M4 21Q14 2 24 21T44 21 64 21 78 21M4 40Q14 21 24 40T44 40 64 40 78 40M4 59Q14 40 24 59T44 59 64 59 78 59"/>',
+clock:'<circle cx="40" cy="40" r="33" fill="white"/><path d="M40 15v25l17 11" stroke-width="5"/>',
+ballot:'<rect x="8" y="32" width="64" height="40" rx="5" fill="white"/><path d="M24 32 32 5 62 14 56 32M23 42h34M37 18l6 7 9-8"/>',
+scale:'<path d="M40 8v60M13 17h54M12 17 2 44h20Zm55 0L57 44h20ZM23 70h34"/><path d="M2 44q10 19 20 0m35 0q10 19 20 0"/>',
+flag:'<path d="M15 74V7m0 5Q35 3 45 13T72 13v37Q55 60 45 50T15 49" fill="white"/>',
+boundary:'<path d="M40 4v72" stroke-dasharray="5 6"/><rect x="5" y="19" width="25" height="42" rx="4"/><circle cx="60" cy="40" r="17" fill="white"/>',
+layers:'<path d="M40 6 75 25 40 44 5 25Z"/><path d="M5 40 40 59 75 40M5 55 40 74 75 55"/>',
+podium:'<path d="M12 36h56L61 49H19ZM28 49h24v25H28Z" fill="white"/><path d="M38 36V12l15-5"/><circle cx="55" cy="7" r="5"/>',
+ring:'<circle cx="29" cy="40" r="24" stroke-width="8"/><circle cx="51" cy="40" r="24" stroke-width="8"/>',
+seed:'<path d="M40 72V37M40 46Q7 46 8 15q33 0 32 31M40 32Q71 32 72 6 41 6 40 32"/><path d="M11 72h58"/>',
+mountain:'<path d="M4 70 32 17 49 47 60 29 77 70Z" fill="white"/><path d="m23 34 9-17 9 17"/>',
+dna:'<path d="M20 4Q77 20 40 40T20 76M60 4Q3 20 40 40T60 76M24 11h32M24 69h32M28 28h24M28 52h24"/>',
+silence:'<circle cx="40" cy="40" r="30"/><path d="M31 23v34m18-34v34" stroke-width="7"/>',
+compass:'<circle cx="40" cy="40" r="34" fill="white"/><path d="m53 14-6 33-33 19 19-33z" fill="currentColor"/>',
+crown:'<path d="M6 19 25 36 40 10 55 36 74 19 64 61H16Z"/><path d="M16 69h48"/>',
+gift:'<rect x="11" y="30" width="58" height="43" rx="5" fill="white"/><rect x="6" y="24" width="68" height="13" rx="3"/><path d="M40 24V73M40 24Q5 21 15 7 29-4 40 24 51-4 65 7 75 21 40 24"/>',
+door:'<path d="M15 73V7H65V73M15 7 48 16V67L15 73Z" fill="white"/><circle cx="39" cy="44" r="3"/>',
+chain:'<path d="M9 29 24 14q10-10 20 0l5 5M32 46l-7 7q-10 10-20 0t0-20l7-7M48 34l7-7q10-10 20 0t0 20L60 62q-10 10-20 0l-5-5M32 21l-9-7m31 46 8 10M40 9v10m0 42v10" stroke-width="6"/>',
+bridge:'<path d="M4 65h72M8 65V48Q40 8 72 48v17M18 42v23M31 29v36M49 29v36M62 42v23"/>',
+cup:'<path d="M16 9H64V29Q64 49 40 49T16 29ZM40 49v19M22 72h36" fill="white"/>',
+bread:'<path d="M7 62V44Q7 16 40 16T73 44v18Z"/><path d="m22 30 9 11m10-13 9 11m10-6 6 8" stroke="white"/>',
+leaf:'<path d="M9 68Q2 11 73 7 72 75 18 70Z"/><path d="M8 73 60 20M34 46V24m0 22h23" stroke="white"/>',
+blocks:'<rect x="7" y="44" width="29" height="29" rx="5"/><rect x="44" y="44" width="29" height="29" rx="5"/><rect x="25" y="6" width="29" height="29" rx="5" fill="white"/>'
+};
+function v19Art(t,mini=false){let [a,b]=V19ART[t.id],g=EDgroup(t.topic),c=g[3],i=KTERMS.indexOf(t),a2=['#f36a35','#36aa77','#527fae','#a078c7','#e8ad32','#268e8f'][(i+2)%6];let p=i%4;let transform=[['translate(87 48) rotate(-7 40 40) scale(1.38)','translate(224 88) rotate(8 40 40) scale(.87)'],['translate(142 29) scale(1.5)','translate(55 101) rotate(-12 40 40) scale(.83)'],['translate(74 62) scale(1.27)','translate(224 45) rotate(10 40 40) scale(1.02)'],['translate(119 48) rotate(5 40 40) scale(1.42)','translate(249 99) scale(.7)']][p];let shape=(key,clr,tf)=>`<g transform="${tf}" color="${clr}" fill="none" stroke="${clr}" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">${V19SHAPES[key]}</g>`;return `<svg class="v19-art ${mini?'v19-mini':''}" viewBox="0 0 360 200" role="img" aria-label="${esc(t.name)} 概念插畫"><rect x="0" y="0" width="360" height="200" rx="20" fill="${c}" opacity=".065"/><circle cx="${p%2?205:154}" cy="98" r="74" fill="${c}" opacity=".12"/><circle cx="267" cy="116" r="42" fill="${a2}" opacity=".12"/><path d="M26 153Q106 188 183 158T335 42" stroke="${c}" stroke-width="1.8" opacity=".32" stroke-dasharray="4 6" fill="none"/><circle cx="34" cy="37" r="7" fill="#f6ce39"/><path d="M311 27v18m-9-9h18" stroke="${a2}" stroke-width="2.5" stroke-linecap="round"/><circle cx="309" cy="174" r="4" fill="${c}" opacity=".6"/>${shape(a,c,transform[0])}${shape(b,a2,transform[1])}</svg>`}
+const v19OldCard=edTermCard;edTermCard=function(t){return v19OldCard(t).replace('<span class="ed-term-tag">',v19Art(t,true)+'<span class="ed-term-tag">')};
+function v19Diagram(d){let nodes=d.nodes;if(d.kind==='branch'){let node=(n,i)=>`<div class="v19-node"><span>0${i+1}</span><strong>${esc(n[0])}</strong><small>${esc(n[1])}</small></div>`;return `<div class="v19-branch">${node(nodes[0],0)}<svg viewBox="0 0 300 36" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0v18H75v18M150 18h75v18" fill="none" stroke="#91a3af" stroke-width="1.5"/></svg><div>${node(nodes[1],1)}${node(nodes[2],2)}</div></div><p class="v19-caption">${esc(d.caption)}</p>`}return `<div class="v19-diagram ${d.kind}" aria-label="神學概念圖解">${nodes.map((n,i)=>`<div class="v19-node"><span>0${i+1}</span><strong>${esc(n[0])}</strong><small>${esc(n[1])}</small></div>${i<nodes.length-1?'<span class="v19-link" aria-hidden="true">'+(['flow','timeline'].includes(d.kind)?'→':d.kind==='branch'?'↔':'＋')+'</span>':''}`).join('')}</div><p class="v19-caption">${esc(d.caption)}</p>`}
+function v19Extra(t){let d=V19DEEP[t.id];if(!d)return '';return `<section class="v19-deep" id="ed-visual"><span class="ed-chapter">VISUAL NOTES / 神學圖解</span><h2>用一張圖理解</h2>${v19Diagram(d)}<div class="v19-dialog"><h3>狐狸與雞的神學教室</h3><div class="v19-bubble">${mascot('fox','curious')}<div><small>狐狸問</small><p>${esc(d.ask)}</p></div></div><div class="v19-bubble chicken">${mascot('chicken','happy')}<div><small>雞說</small><p>${esc(d.answer)}</p></div></div></div>${d.person||d.work?`<aside class="v19-reading"><span class="ed-chapter">READING NOTES / 思想與著作</span>${d.person?`<h3>${esc(d.person)}</h3>`:''}${d.work?`<strong>${esc(d.work)}</strong>`:''}<p>${esc(d.why)}</p></aside>`:''}<a class="v19-source" href="${esc(d.ref[1])}" rel="noopener noreferrer" target="_blank">圖解延伸閱讀：${esc(d.ref[0])} ↗</a><p class="v19-caption">圖解與角色對話為編輯整理，並非文獻原文；各思想內部仍有不同版本。</p></section>`}
+const v19OldArticle=edArticle;edArticle=function(id){let t=kt(id),d=V19DEEP[id],h=v19OldArticle(id);h=h.replace('<header class="ed-article-head">','<header class="ed-article-head v19-head"><div class="v19-head-copy">').replace('</header><div class="ed-article-body">',`</div><div class="v19-hero-art">${v19Art(t)}<span>概念插畫 · ${esc(t.name)}</span></div></header><div class="ed-article-body">`);if(d){h=h.replace('<section id="ed-example">',v19Extra(t)+'<section id="ed-example">');h=h.replace('<button class="ed-anchor" data-ed-anchor="ed-example">','<button class="ed-anchor" data-ed-anchor="ed-visual">神學圖解與對話</button><button class="ed-anchor" data-ed-anchor="ed-example">')}return h};
+const v19OldHome=edHome;edHome=function(){let h=v19OldHome();let ids=['cross-card-1','grace-card-2','salvation-card-1'];let section=`<div class="ed-heading v19-feature-head"><div><span class="ed-kicker">ILLUSTRATED THEOLOGY</span><h2>從一張圖開始讀神學</h2><p>概念插畫、圖解、生活中的提問。</p></div></div><div class="v19-feature-grid">${ids.map(id=>{let t=kt(id);return `<button data-ed-term="${id}" class="v19-feature-card">${v19Art(t)}<span>${esc(t.topicTitle)}</span><strong>${esc(t.name)}</strong><p>${esc(t.main)}</p><b>開始閱讀 →</b></button>`}).join('')}</div>`;return h.replace('<div class="ed-heading" id="lib-index">',section+'<div class="ed-heading" id="lib-index">')};
